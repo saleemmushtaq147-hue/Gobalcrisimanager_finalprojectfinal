@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fragment_world_map.xml  ──  Strategic World Map -->
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- ── HEADER ROW: Title + Crisis Level Badge ── -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:id="@+id/ll_map_header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/chip_crisis_level"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strategic_world_map"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/on_background" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/map_subtitle"
+                    android:textSize="13sp"
+                    android:textColor="@color/on_surface_variant"
+                    android:layout_marginTop="2dp" />
+
+            </LinearLayout>
+
+            <!-- Animated crisis level chip -->
+            <TextView
+                android:id="@+id/chip_crisis_level"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠ CRISIS: 4"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/on_error"
+                android:background="@color/error"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- ── FILTER TABS ── -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab_layout_map"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:tabMode="scrollable"
+            app:tabGravity="start"
+            app:tabSelectedTextColor="@color/primary"
+            app:tabTextColor="@color/on_surface_variant"
+            app:tabIndicatorColor="@color/primary"
+            app:tabBackground="@color/surface_container_lowest"
+            app:tabRippleColor="@color/surface_container_high"
+            android:background="@color/surface_container_lowest"
+            app:tabTextAppearance="@style/TextAppearance.StratCom.LabelMd">
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_environment" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_economy" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_stability" />
+
+            <com.google.android.material.tabs.TabItem
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_resources" />
+
+        </com.google.android.material.tabs.TabLayout>
+
+        <!-- ── 10-YEAR PROJECTION CHART CARD ── -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Style.StratCom.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Card header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_policy"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="@null" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/projection_title"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/on_background" />
+
+                </LinearLayout>
+
+                <!-- Chart Legend -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+
+                    <View
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:background="@color/error"
+                        android:layout_marginEnd="4dp"
+                        android:layout_gravity="center_vertical" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CO₂ Output"
+                        android:textSize="11sp"
+                        android:textColor="@color/on_surface_variant"
+                        android:layout_marginEnd="16dp" />
+
+                    <View
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:background="@color/primary"
+                        android:layout_marginEnd="4dp"
+                        android:layout_gravity="center_vertical" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Global Support"
+                        android:textSize="11sp"
+                        android:textColor="@color/on_surface_variant" />
+
+                </LinearLayout>
+
+                <!-- Custom chart view (draws the SVG-style line chart in Java) -->
+                <com.example.globalcrisismanager.ui.widget.ProjectionChartView
+                    android:id="@+id/chart_projection"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:background="@color/surface_container_low" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ── REGION CARDS ROW ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REGIONAL STATUS"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:textColor="@color/on_surface_variant"
+            android:layout_marginBottom="8dp" />
+
+        <!-- North America Region Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_region_na"
+            style="@style/Style.StratCom.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tv_region_na_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="North America"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/on_surface"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/tv_region_na_status" />
+
+                <TextView
+                    android:id="@+id/tv_region_na_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MODERATE"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/status_warning_text"
+                    android:background="@color/status_warning_bg"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingBottom="3dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Mini progress bars for 4 indicators -->
+                <LinearLayout
+                    android:id="@+id/ll_na_indicators"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_region_na_name"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent">
+
+                    <!-- Economy -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="6dp">
+                        <TextView android:layout_width="70dp" android:layout_height="wrap_content"
+                            android:text="Economy" android:textSize="11sp" android:textColor="@color/on_surface_variant" />
+                        <ProgressBar android:id="@+id/pb_na_economy"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="0dp" android:layout_height="6dp"
+                            android:layout_weight="1" android:progress="65"
+                            android:layout_marginEnd="8dp"
+                            android:progressTint="@color/primary"
+                            android:progressBackgroundTint="@color/surface_container_highest" />
+                        <TextView android:layout_width="30dp" android:layout_height="wrap_content"
+                            android:text="65%" android:textSize="11sp" android:textStyle="bold"
+                            android:textColor="@color/primary" android:gravity="end" />
+                    </LinearLayout>
+
+                    <!-- Ecology -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="6dp">
+                        <TextView android:layout_width="70dp" android:layout_height="wrap_content"
+                            android:text="Ecology" android:textSize="11sp" android:textColor="@color/on_surface_variant" />
+                        <ProgressBar android:id="@+id/pb_na_ecology"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="0dp" android:layout_height="6dp"
+                            android:layout_weight="1" android:progress="32"
+                            android:layout_marginEnd="8dp"
+                            android:progressTint="@color/tertiary_container"
+                            android:progressBackgroundTint="@color/surface_container_highest" />
+                        <TextView android:layout_width="30dp" android:layout_height="wrap_content"
+                            android:text="32%" android:textSize="11sp" android:textStyle="bold"
+                            android:textColor="@color/tertiary_container" android:gravity="end" />
+                    </LinearLayout>
+
+                    <!-- Health -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="6dp">
+                        <TextView android:layout_width="70dp" android:layout_height="wrap_content"
+                            android:text="Health" android:textSize="11sp" android:textColor="@color/on_surface_variant" />
+                        <ProgressBar android:id="@+id/pb_na_health"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="0dp" android:layout_height="6dp"
+                            android:layout_weight="1" android:progress="88"
+                            android:layout_marginEnd="8dp"
+                            android:progressTint="@color/secondary_container"
+                            android:progressBackgroundTint="@color/surface_container_highest" />
+                        <TextView android:layout_width="30dp" android:layout_height="wrap_content"
+                            android:text="88%" android:textSize="11sp" android:textStyle="bold"
+                            android:textColor="@color/secondary_container" android:gravity="end" />
+                    </LinearLayout>
+
+                    <!-- Stability -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:layout_width="70dp" android:layout_height="wrap_content"
+                            android:text="Stability" android:textSize="11sp" android:textColor="@color/on_surface_variant" />
+                        <ProgressBar android:id="@+id/pb_na_stability"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="0dp" android:layout_height="6dp"
+                            android:layout_weight="1" android:progress="54"
+                            android:layout_marginEnd="8dp"
+                            android:progressTint="@color/primary_container"
+                            android:progressBackgroundTint="@color/surface_container_highest" />
+                        <TextView android:layout_width="30dp" android:layout_height="wrap_content"
+                            android:text="54%" android:textSize="11sp" android:textStyle="bold"
+                            android:textColor="@color/primary_container" android:gravity="end" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

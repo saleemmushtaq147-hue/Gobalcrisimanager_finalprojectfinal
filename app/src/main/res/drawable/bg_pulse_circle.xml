@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_pulse_circle.xml  ─  animated pulsing circle for map threat indicator -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/status_critical_bg" />
+    <stroke
+        android:width="2dp"
+        android:color="@color/error" />
+</shape>

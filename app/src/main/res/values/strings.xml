@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STRAT-COM GLOBAL</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_policy">Policy</string>
+    <string name="nav_map">World Map</string>
+    <string name="nav_intel">Intel Log</string>
+
+    <string name="year_label">YEAR</string>
+    <string name="funds_label">FUNDS</string>
+    <string name="co2_label">CO2 LEVEL</string>
+    <string name="global_threat_overview">Global Threat Overview</string>
+    <string name="live_updates">LIVE</string>
+    <string name="north_america">North America</string>
+    <string name="active_directives">Active Directives</string>
+    <string name="critical_needs">Critical Needs</string>
+    <string name="directive_text">Immediate ecological intervention required. Carbon output exceeding regional limits. Recommend initiating Clean Energy Subsidies.</string>
+    <string name="filter_all">Filter: All Threats</string>
+    <string name="filter_eco">Filter: Ecological</string>
+    <string name="filter_econ">Filter: Economic</string>
+
+    <string name="available_policies">AVAILABLE POLICIES</string>
+    <string name="available_funds_label">AVAILABLE FUNDS</string>
+    <string name="funds_amount">$100M</string>
+    <string name="policy_green_title">Green Investment</string>
+    <string name="policy_green_desc">Subsidize renewable infrastructure</string>
+    <string name="policy_green_cost">-$30M</string>
+    <string name="policy_vaccine_title">Vaccination Drive</string>
+    <string name="policy_vaccine_desc">Accelerate regional rollout program</string>
+    <string name="policy_vaccine_cost">-$15M</string>
+    <string name="policy_trade_title">Trade Agreement</string>
+    <string name="policy_trade_desc">Open new supply chain corridors</string>
+    <string name="policy_trade_cost">-$45M</string>
+    <string name="policy_peace_title">Peace Initiative</string>
+    <string name="policy_peace_desc">Mediate regional conflict zones</string>
+    <string name="policy_peace_cost">-$25M</string>
+    <string name="authorize_deployment">AUTHORIZE DEPLOYMENT</string>
+    <string name="deploy_icon">Bolt</string>
+
+    <string name="intel_crisis_log">Intel and Crisis Log</string>
+    <string name="global_resilience_score">Global Resilience Score</string>
+    <string name="resilience_stable">Stable</string>
+    <string name="resilience_78">78%</string>
+    <string name="resilience_desc">System operational. Minor disruptions detected in localized sectors.</string>
+    <string name="news_feed">News Feed and Event Log</string>
+    <string name="pathogen_title">New Pathogen Strain Detected</string>
+    <string name="pathogen_date">OCT 24, 2025</string>
+    <string name="pathogen_desc">Anomalous biological indicators reported in major transit hubs. Risk level elevated to critical.</string>
+    <string name="filter">Filter</string>
+    <string name="health_stat">Health</string>
+    <string name="econ_stat">Econ</string>
+
+    <string name="strategic_world_map">Strategic World Map</string>
+    <string name="map_subtitle">Global situational intelligence overview</string>
+    <string name="crisis_level">CRISIS LEVEL: 4</string>
+    <string name="projection_title">10-Year Projection Trend</string>
+    <string name="tab_environment">Environment</string>
+    <string name="tab_economy">Economy</string>
+    <string name="tab_stability">Stability</string>
+    <string name="tab_resources">Resources</string>
+
+    <string name="gauge_65">65%</string>
+    <string name="gauge_32">32%</string>
+    <string name="gauge_88">88%</string>
+    <string name="gauge_54">54%</string>
+
+    <string name="cd_globe_icon">Global navigation icon</string>
+    <string name="cd_warning_icon">Crisis warning icon</string>
+    <string name="cd_eco_icon">Ecology policy icon</string>
+    <string name="cd_vaccine_icon">Vaccination policy icon</string>
+    <string name="cd_handshake_icon">Trade agreement icon</string>
+    <string name="cd_peace_icon">Peace initiative icon</string>
+    <string name="cd_bank_icon">Account balance icon</string>
+    <string name="cd_map_placeholder">World crisis map</string>
+</resources>

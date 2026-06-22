@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF0058BC</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FF0070EB</color>
+    <color name="on_primary_container">#FFFEFCFF</color>
+    <color name="primary_fixed">#FFD8E2FF</color>
+    <color name="primary_fixed_dim">#FFADC6FF</color>
+    <color name="on_primary_fixed">#FF001A41</color>
+    <color name="on_primary_fixed_variant">#FF004493</color>
+    <color name="inverse_primary">#FFADC6FF</color>
+    <color name="surface_tint">#FF005BC0</color>
+
+    <color name="secondary">#FF185BB9</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="secondary_container">#FF689DFE</color>
+    <color name="on_secondary_container">#FF003372</color>
+    <color name="secondary_fixed">#FFD8E2FF</color>
+    <color name="secondary_fixed_dim">#FFADC6FF</color>
+    <color name="on_secondary_fixed">#FF001A41</color>
+    <color name="on_secondary_fixed_variant">#FF004493</color>
+
+    <color name="tertiary">#FFBB001D</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+    <color name="tertiary_container">#FFE22430</color>
+    <color name="on_tertiary_container">#FFFFFFFF</color>
+    <color name="tertiary_fixed">#FFFFDAD7</color>
+    <color name="tertiary_fixed_dim">#FFFFB3AE</color>
+    <color name="on_tertiary_fixed">#FF410004</color>
+    <color name="on_tertiary_fixed_variant">#FF930014</color>
+
+    <color name="error">#FFBA1A1A</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="error_container">#FFFFDAD6</color>
+    <color name="on_error_container">#FF93000A</color>
+
+    <color name="background">#FFF8F9FE</color>
+    <color name="on_background">#FF191C1F</color>
+    <color name="surface">#FFF8F9FE</color>
+    <color name="surface_dim">#FFD9DADE</color>
+    <color name="surface_bright">#FFF8F9FE</color>
+    <color name="surface_container_lowest">#FFFFFFFF</color>
+    <color name="surface_container_low">#FFF3F3F8</color>
+    <color name="surface_container">#FFEDEEF2</color>
+    <color name="surface_container_high">#FFE7E8EC</color>
+    <color name="surface_container_highest">#FFE1E2E7</color>
+    <color name="surface_variant">#FFE1E2E7</color>
+
+    <color name="on_surface">#FF191C1F</color>
+    <color name="on_surface_variant">#FF414754</color>
+    <color name="outline">#FF727785</color>
+    <color name="outline_variant">#FFC1C6D6</color>
+
+    <color name="inverse_surface">#FF2E3134</color>
+    <color name="inverse_on_surface">#FFF0F0F5</color>
+
+    <color name="status_critical_bg">#1ABA1A1A</color>
+    <color name="status_warning_bg">#1AF0A500</color>
+    <color name="status_safe_bg">#1A2E7D32</color>
+    <color name="status_safe_text">#FF2E7D32</color>
+    <color name="status_warning_text">#FFF0A500</color>
+
+    <color name="nav_selected">#FF0058BC</color>
+    <color name="nav_unselected">#FF727785</color>
+
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+</resources>

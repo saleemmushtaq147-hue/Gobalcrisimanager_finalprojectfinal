@@ -1,0 +1,60 @@
+// app/build.gradle  ──  STRAT-COM GLOBAL Crisis Manager
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.globalcrisismanager'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.globalcrisismanager"
+        minSdk 26                   // Android 8.0 — covers 95%+ of devices
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+        debug {
+            applicationIdSuffix ".debug"
+            debuggable true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true     // Enables ViewBinding (optional upgrade path)
+    }
+}
+
+dependencies {
+    // ── AndroidX Core ────────────────────────────────────────────────────────
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.fragment:fragment:1.8.1'
+
+    // ── Material Design 3 ────────────────────────────────────────────────────
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // ── Layouts ──────────────────────────────────────────────────────────────
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+
+    // ── ViewModel + LiveData ─────────────────────────────────────────────────
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.8.3'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.8.3'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.8.3'
+
+    // ── RecyclerView (for future policy list expansion) ───────────────────────
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+}
